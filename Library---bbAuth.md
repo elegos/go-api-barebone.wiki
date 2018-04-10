@@ -47,4 +47,5 @@ The `secrets.csv` file must have the username and password columns. Additional c
 ```csv
 myUsername,myp4ssw0rd
 superuser,wh4t3v3r
+mynick,mypass,"my grants","my var"
 ```
