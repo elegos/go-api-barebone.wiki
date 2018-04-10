@@ -43,7 +43,8 @@ The `secrets.json` file must be something like this:
 {"salt": "<put your secret salt here>"}
 ```
 
-The `secrets.csv` file must have the username and password columns.
+The `secrets.csv` file must have the username and password columns. Additional columns may be added (for example to use the file to store grants)
 ```csv
 myUsername,myp4ssw0rd
+superuser,wh4t3v3r
 ```
